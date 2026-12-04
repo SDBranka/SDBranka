@@ -5,7 +5,7 @@
 - 🔭 I’m currently working on **updating my GitHub with former projects**
 - 🌱 I’m currently learning **Machine Learning**
 - 👯 I’m looking to collaborate **with developers of all skill levels and disciplines**
-- 🥅 2023 Goals: Contribute more to Open Source projects
+- 🥅 2027 Goals: Contribute more to Open Source projects
 - ⚡ Fun fact: I love to play music and build things
 <br/>
 
